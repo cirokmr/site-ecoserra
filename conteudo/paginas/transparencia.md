@@ -22,4 +22,10 @@ Abaixo os dados para transparência conforme artigo 11, incisos I a VI, da Lei n
 
 <h2 class="chapter"><span>03</span>Remuneração da equipe da entidade gestora</h2>
 
-<dl class="facts"><dt>Nutricionista</dt><dd>R$ 2.439,00/mês</dd><dt>Coordenação do projeto e prestação de contas</dt><dd>R$ 3.840,00/mês</dd><dt>Monitoramento e apoios às cozinhas solidárias</dt><dd>R$ 1.920,00/mês</dd></dl>
+<dl class="facts"><dt>Nutricionista</dt><dd>2026 – R$ 14.634,00<br />2027 – R$ 24.390,00</dd><dt>Coordenação do projeto e prestação de contas</dt><dd>2026 – R$ 23.040,00<br />2027 – R$ 38.400,00</dd><dt>Monitoramento e apoio às cozinhas solidárias</dt><dd>2026 – R$ 11.520,00<br />2027 – R$ 19.200,00</dd></dl>
+
+<h2 class="chapter"><span>04</span>Prestação de contas</h2>
+
+<dl class="facts"><dt>Situação atual</dt><dd>Parceria em execução até 02/11/2027</dd><dt>Data prevista para prestação de contas final</dt><dd>31/01/2028</dd><dt>Resultado da análise</dt><dd>Não aplicável neste momento – parceria em execução</dd></dl>
+
+<p class="note">Obs.: as informações desta seção serão atualizadas conforme o avanço da execução e da prestação de contas da parceria.</p>

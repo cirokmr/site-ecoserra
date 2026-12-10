@@ -28,6 +28,7 @@
 - [ ] Zonas e dias de entrega (Serra Catarinense e Florianópolis) no painel: Loja → Entrega.
 - [ ] Confirmar o WhatsApp de pedidos (hoje o site mostra os dois telefones como telefone), o Instagram e o CNPJ da matriz (só o da filial Ecoilha aparece, na Transparência).
 - [ ] Tamanho e preço da cesta da semana.
+- [ ] **Transparência, seção 04 (Prestação de contas)**, incluída em 10/12/2026 a pedido da diretora do projeto (documento "Mudanças no site TRANSPARÊNCIA 2"): atualizar conforme o avanço da parceria. Execução até 02/11/2027; prestação de contas final prevista para 31/01/2028; depois disso, trocar o "Resultado da análise". No mesmo pedido, a seção 03 passou de valores mensais para os valores por ano (2026 e 2027).
 
 ## Técnicas
 - [ ] Conectar o repositório à Vercel e, no Tombo CMS (site ecoserra → Outros endereços), cadastrar o endereço de prévia da Vercel: sem isso a API da loja e o formulário recusam o site (CORS).
