@@ -22,7 +22,7 @@ Abaixo os dados para transparência conforme artigo 11, incisos I a VI, da Lei n
 
 <h2 class="chapter"><span>03</span>Remuneração da equipe da entidade gestora</h2>
 
-<dl class="facts"><dt>Nutricionista</dt><dd>2026 – R$ 14.634,00<br />2027 – R$ 24.390,00</dd><dt>Coordenação do projeto e prestação de contas</dt><dd>2026 – R$ 23.040,00<br />2027 – R$ 38.400,00</dd><dt>Monitoramento e apoio às cozinhas solidárias</dt><dd>2026 – R$ 11.520,00<br />2027 – R$ 19.200,00</dd></dl>
+<dl class="facts"><dt>Nutricionista</dt><dd>2026 – R$ 14.634,00<br />2027 – R$ 24.390,00</dd><dt>Coordenação do projeto e prestação de contas</dt><dd>2026 – R$ 23.040,00<br />2027 – R$ 38.400,00</dd><dt>Monitoramento e apoio às cozinhas solidárias</dt><dd>2026 – R$ 11.520,00<br />2027 – R$ 19.200,00</dd><dt>Total de 2026</dt><dd>R$ 49.194,00</dd><dt>Total de 2027</dt><dd>R$ 81.990,00</dd><dt>Total geral de 2026 e 2027</dt><dd>R$ 131.184,00</dd></dl>
 
 <h2 class="chapter"><span>04</span>Prestação de contas</h2>
 
